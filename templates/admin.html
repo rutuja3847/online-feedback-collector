@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Admin Dashboard</h2>
+
+<p>Total Feedback: <strong>{{ total }}</strong></p>
+<p>Average Rating: <strong>{{ avg }}</strong></p>
+
+<a href="/export-csv" class="btn btn-success mb-3">Download CSV</a>
+
+<table class="table table-bordered">
+    <tr>
+        <th>ID</th><th>Name</th><th>Email</th>
+        <th>Rating</th><th>Comments</th><th>Date</th>
+    </tr>
+    {% for row in data %}
+    <tr>
+        <td>{{ row[0] }}</td>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[3] }}</td>
+        <td>{{ row[4] }}</td>
+        <td>{{ row[5] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

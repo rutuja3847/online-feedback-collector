@@ -1,0 +1,103 @@
+.custom-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+/* Body Styling */
+body {
+background: linear-gradient(135deg, #667eea, #764ba2);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+min-height: 100vh;
+}
+
+/* Container Card Effect */
+.container {
+background: white;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Navbar Styling */
+.navbar {
+box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Headings */
+h2 {
+font-weight: 600;
+margin-bottom: 20px;
+color: #333;
+}
+
+/* Form Inputs */
+.form-control {
+border-radius: 8px;
+transition: all 0.3s ease;
+}
+
+.form-control:focus {
+border-color: #764ba2;
+box-shadow: 0 0 8px rgba(118, 75, 162, 0.4);
+}
+
+/* Buttons */
+.btn-primary {
+background: #764ba2;
+border: none;
+border-radius: 8px;
+padding: 10px 20px;
+transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+background: #5a3d82;
+transform: scale(1.05);
+}
+
+.btn-warning {
+border-radius: 8px;
+}
+
+.btn-success {
+border-radius: 8px;
+}
+
+/* Table Styling */
+.table {
+margin-top: 20px;
+}
+
+.table th {
+background-color: #764ba2;
+color: white;
+text-align: center;
+}
+
+.table td {
+text-align: center;
+vertical-align: middle;
+}
+
+/* Dashboard Stats */
+p strong {
+color: #764ba2;
+font-size: 18px;
+}
+
+/* Smooth Animation */
+.container {
+animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
